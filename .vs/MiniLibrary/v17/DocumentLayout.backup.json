@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\controllers\\yazarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:controllers\\yazarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\views\\yazar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:views\\yazar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\views\\yazar\\ekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:views\\yazar\\ekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|c:\\users\\yasin\\desktop\\minilibrary\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C860562F-7566-4E26-8AE4-37017BAE5EF1}|MiniLibrary.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T14:20:43.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-22T05:57:08.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBEAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T05:55:54.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ekle.cshtml",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Yazar\\Ekle.cshtml",
+              "RelativeDocumentMoniker": "Views\\Yazar\\Ekle.cshtml",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Yazar\\Ekle.cshtml",
+              "RelativeToolTip": "Views\\Yazar\\Ekle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-22T05:55:54.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Yazar\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Yazar\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Views\\Yazar\\Index.cshtml",
+              "RelativeToolTip": "Views\\Yazar\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-22T05:55:54.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "YazarController.cs",
+              "DocumentMoniker": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Controllers\\YazarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\YazarController.cs",
+              "ToolTip": "C:\\Users\\yasin\\Desktop\\MiniLibrary\\Controllers\\YazarController.cs",
+              "RelativeToolTip": "Controllers\\YazarController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T05:55:54.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

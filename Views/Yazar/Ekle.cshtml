@@ -1,0 +1,17 @@
+﻿@model MiniLibrary.Models.Yazarlar
+
+@{
+    ViewData["Title"] = "Ekle";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Yazar Ekle</h1>
+
+<br />
+
+<form action="Ekle" method="post">
+    <input type="text" name="YazarAdi" placeholder="Yazar Adı Giriniz" /><br />
+    <input type="text" name="YazarSoyadi" placeholder="Yazar Soyadı Giriniz" /><br />
+    <input type="submit" value="Yazar Ekle"/>
+</form>
+

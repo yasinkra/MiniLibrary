@@ -1,0 +1,26 @@
+﻿@model IEnumerable<MiniLibrary.Models.Yazarlar>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Yazarlar Listemiz</h1>
+
+<table>
+    <thead>
+        <tr>
+            <td>Yazar Adı</td>
+            <td>Yazar Soyadı</td>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+        {
+            <tr>
+                <td>@item.YazarAdi</td>
+                <td>@item.YazarSoyadi</td>
+            </tr>
+        }
+    </tbody>
+</table>
